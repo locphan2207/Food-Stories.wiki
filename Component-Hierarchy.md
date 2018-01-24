@@ -33,7 +33,8 @@
 ### Article (or Story)
 * Article
   * ArticleHeader
-    * ArticleNavbar
+    * ArticleNavbarContainer
+      * ArticleNavbar
   * ArticleBody
     * ArticleTitle
     * ArticleAuthor
@@ -41,6 +42,10 @@
 
 ***
 ### Comment
-* Comment
-  * CommentContainer
-    * CommentTitle
+* CommentContainer
+  * Comment
+    * CommentFormContainer
+      * CommentForm
+    * CommentIndexContainer
+      * CommentIndex
+        * CommentIndexItem
