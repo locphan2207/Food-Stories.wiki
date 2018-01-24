@@ -4,8 +4,6 @@
   * MainPage (all other Components are rendered inside here)
   * Footer
 
-
-
 ***
 ## Session Form
 * SessionFormContainer -> SessionForm
@@ -25,3 +23,5 @@
 ## How-To Index / Video Index
 * HowtoIndexContainer -> HowtoIndex
   * HowtoIndexItem (Can be reused for Video)
+
+***
