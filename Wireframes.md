@@ -1,1 +1,1 @@
-![](https://photos-6.dropbox.com/t/2/AACJHx-H3RzLTFpawAlfXLJtsh9QqbPjeV8EdQ-xh_5e-g/12/154930885/png/32x32/1/_/1/2/Homepage.png/EK6bt3YYuG4gBygH/945xPOZwtZCkFS3IC1-bQ_tcdq89REHH3FIbEhooEBw?preserve_transparency=1&size=2048x1536&size_mode=3)
+![](https://photos-6.dropbox.com/t/2/AACJHx-H3RzLTFpawAlfXLJtsh9QqbPjeV8EdQ-xh_5e-g/12/154930885/png/32x32/1/_/1/2/Homepage.png)
