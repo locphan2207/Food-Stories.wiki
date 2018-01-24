@@ -3,6 +3,20 @@
   * NavBar
   * MainPage (all other Components are rendered inside here)
   * Footer
-#Session Form
-* SessionFormContainer
-  * SessionForm
+***
+# Session Form
+* SessionFormContainer -> SessionForm
+***
+# Recipe Index / Story Index / Category Index
+* RecipeIndexContainer -> RecipeIndex
+  * RecipeIndexItem (Can be reused for Story, Category)
+***
+# Search Form
+* SearchFormContainer -> SearchForm
+    * FilterOptionsContainer -> FilterOptions
+      * FilterOptionItem
+    * SearchResult
+***
+# How-To Index / Video Index
+* HowtoIndexContainer -> HowtoIndex
+  * HowtoIndexItem (Can be reused for Video)
