@@ -1,6 +1,6 @@
 Welcome to Food Stories wiki!
 
-# Kitchen Stories Proposal
+# Food Stories Proposal
 
 * [MVP List](https://github.com/locphan2207/Food-Stories/wiki/MVP-List) 
 * [Schema](https://github.com/locphan2207/Food-Stories/wiki/Database-Schema) 
