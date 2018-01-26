@@ -10,4 +10,44 @@
 * /how-tos
   * /how-tos/:videoId (use videoId because how-to is also video)
 * /videos
-  * /videos/:videoId    
+  * /videos/:videoId 
+***
+## API Endpoints
+
+### users 
+`POST /api/users` - sign up  
+
+### stories
+`GET /api/stories` - returns relevant stories  
+`GET /api/stories/:id` - returns story  
+`POST /api/stories` - creates a story  
+`PATCH /api/stories/:id` - edit a story  
+`DELETE /api/stories/:id` - remove a story  
+
+### recipes
+`GET /api/recipes` - returns relevant recipes  
+`GET /api/recipes/:id` - returns recipe  
+`POST /api/recipes` - creates a recipe  
+`PATCH /api/recipes/:id` - edit a recipe  
+`DELETE /api/recipes/:id` - remove a recipe  
+
+### videos
+`GET /api/videos` - returns relevant videos  
+`GET /api/videos/:id` - returns video  
+`POST /api/videos` - creates a video  
+`PATCH /api/videos/:id` - edit a video  
+`DELETE /api/videos/:id` - remove a video  
+
+### comments
+`POST /api/:storyId/comments` - comment a story
+`POST /api/:recipeId/comments` - comment a recipe
+`DELETE /api/comments/:commentId` - delete a comment  
+
+### ratings
+`POST /api/:storyId/ratings` - rate a story
+`POST /api/:recipeId/ratings` - rate a recipe
+`PUT /api/comments/:commentId` - update a rating  
+
+### likes
+`POST /api/:commentId/likes` - like a comment
+`DELETE /api/likes/:likeId` - unlike
