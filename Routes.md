@@ -44,9 +44,9 @@
 `DELETE /api/comments/:commentId` - delete a comment  
 
 ### ratings
-`POST /api/:storyId/ratings` - rate a story
-`POST /api/:recipeId/ratings` - rate a recipe
-`PUT /api/comments/:commentId` - update a rating  
+`POST /api/:storyId/ratings` - rate a story  
+`POST /api/:recipeId/ratings` - rate a recipe  
+`PUT /api/comments/:commentId` - update a rating   
 
 ### likes
 `POST /api/:commentId/likes` - like a comment
