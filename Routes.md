@@ -38,14 +38,14 @@
 `DELETE /api/videos/:id` - remove a video  
 
 ### comments
-`POST /api/:storyId/comments` - comment a story
-`POST /api/:recipeId/comments` - comment a recipe
+`POST /api/:storyId/comments` - comment a story  
+`POST /api/:recipeId/comments` - comment a recipe  
 `DELETE /api/comments/:commentId` - delete a comment  
 
 ### ratings
 `POST /api/:storyId/ratings` - rate a story  
 `POST /api/:recipeId/ratings` - rate a recipe  
-`PUT /api/comments/:commentId` - update a rating   
+`PUT /api/ratings/:ratingId` - update a rating   
 
 ### likes
 `POST /api/:commentId/likes` - like a comment  
