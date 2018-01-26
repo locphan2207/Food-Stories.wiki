@@ -13,7 +13,6 @@
   * /videos/:videoId 
 ***
 ## API Endpoints
-
 ### users 
 `POST /api/users` - sign up  
 
@@ -49,5 +48,5 @@
 `PUT /api/comments/:commentId` - update a rating   
 
 ### likes
-`POST /api/:commentId/likes` - like a comment
-`DELETE /api/likes/:likeId` - unlike
+`POST /api/:commentId/likes` - like a comment  
+`DELETE /api/likes/:likeId` - unlike   
