@@ -1,6 +1,6 @@
 ```JavaScript
 {
-  stories: {
+  recipes: {
     byId: {
       "2": {
         id: "2",
