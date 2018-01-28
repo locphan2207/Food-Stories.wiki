@@ -38,6 +38,7 @@
 | `title` | string | not null |
 | `author` | string | not null |
 | `img_url` | string | not null |
+| `like_num` | integer | |
 | `text` | text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
@@ -80,6 +81,7 @@
 | `story_id` | integer | not null, foreign key |
 | `user_id` | integer | not null, foreign key |
 | `comment_id` | integer | |
+| `like_num` | integer | |
 | `text` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
