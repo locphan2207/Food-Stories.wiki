@@ -51,7 +51,9 @@
 | `title` | string | not null |
 | `video_url` | string | not null |
 | `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |  
+| `updated_at` | datetime | not null | 
+
+**Note**: `video_url` is Vimeo/Youtube
 
 ## `recipe_comments`
 | column name | data type | details |
