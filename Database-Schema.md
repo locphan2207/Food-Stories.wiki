@@ -1,4 +1,4 @@
-## `users`
+### `users`
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
@@ -9,8 +9,8 @@
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
-## `recipes`
+---
+### `recipes`
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
@@ -28,9 +28,10 @@
 | `updated_at` | datetime | not null |
 
   
-**Note**: rich text editor for `text`?
+**Note**: rich text editor for `text`?   
 
-## `stories`
+---
+### `stories`
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
@@ -42,9 +43,10 @@
 | `updated_at` | datetime | not null | 
 
        
-**Note**: rich text editor for `text`?
+**Note**: rich text editor for `text`?   
 
-## `videos`
+---
+### `videos`
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
@@ -53,30 +55,32 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
 
-**Note**: `video_url` is Vimeo/Youtube
+**Note**: `video_url` is Vimeo/Youtube   
 
-## `recipe_comments`
+---
+### `recipe_comments`
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `recipe_id` | integer | not null, foreign key |
 | `user_id` | integer | not null, foreign key |
 | `comment_id` | integer | |
-| `text` | string | |
+| `text` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
 
 
-**Note**: `comment_id` is in table
+**Note**: `comment_id` is in table   
 
-## `story_comments`
+---
+### `story_comments`
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `story_id` | integer | not null, foreign key |
 | `user_id` | integer | not null, foreign key |
 | `comment_id` | integer | |
-| `text` | string | |
+| `text` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
 
