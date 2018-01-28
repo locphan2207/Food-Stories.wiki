@@ -38,7 +38,6 @@
 | `title` | string | not null |
 | `author` | string | not null |
 | `img_url` | string | not null |
-| `like_num` | integer | |
 | `text` | text | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
