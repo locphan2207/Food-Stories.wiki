@@ -55,11 +55,13 @@
           id: "1",
           user: "3",
           body: "...",
+          like_num: 2
         },
         "2": {
           id: "2",
           user: "3",
           body: "...",
+          like_num: 2
         },
         "3": {
           id: "3",
@@ -70,6 +72,7 @@
           id: "5",
           user: "10",
           body: "...",
+          like_num: 10
         }
       },
     },
