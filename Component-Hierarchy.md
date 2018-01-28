@@ -6,35 +6,29 @@
 
 ***
 ### Session Form
-* SessionFormContainer
-  * SessionForm
+* SessionFormContainer + SessionForm
 
 ***
 ### Recipe Index / Story Index / Category Index
-* RecipeIndexContainer
-  * RecipeIndex
-    * RecipeIndexItem (Can be reused for Story, Category)
+* RecipeIndexContainer + RecipeIndex
+  * RecipeIndexItem (Can be reused for Story, Category)
 
 ***
 ### Search Form
-* SearchFormContainer
-  * SearchForm
-    * FilterOptionsContainer
-      * FilterOptions
-        * FilterOptionItem
-    * SearchResult
+* SearchFormContainer + SearchForm
+  * FilterOptionsContainer + FilterOptions
+      * FilterOptionItem
+  * SearchResult
 ***
 ### How-To Index / Video Index
-* HowtoIndexContainer
-  * HowtoIndex
-    * HowtoIndexItem (Can be reused for Video)
+* HowtoIndexContainer + HowtoIndex
+  * HowtoIndexItem (Can be reused for Video)
 
 ***
 ### Article (or Story)
 * Article
   * ArticleHeader
-    * ArticleNavbarContainer
-      * ArticleNavbar
+    * ArticleNavbarContainer + ArticleNavbar
   * ArticleBody
     * ArticleTitle
     * ArticleAuthor
@@ -42,10 +36,7 @@
 
 ***
 ### Comment
-* CommentContainer
-  * Comment
-    * CommentFormContainer
-      * CommentForm
-    * CommentIndexContainer
-      * CommentIndex
-        * CommentIndexItem
+* CommentContainer + Comment
+  * CommentFormContainer + CommentForm
+  * CommentIndexContainer + CommentIndex
+      * CommentIndexItem
