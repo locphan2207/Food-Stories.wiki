@@ -1,5 +1,27 @@
-### General 
-![General](https://scontent-lax3-1.xx.fbcdn.net/v/t35.0-12/27265730_10211041540289974_1144385824_o.png?oh=18de2ca22bf5124cde1eeb05b03f206f&oe=5A6B4994)
+### Sign Up/ Log In 
+![General](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Login%3ASignup.png)
 ***
-### Recipe Index
-![](https://scontent-lax3-1.xx.fbcdn.net/v/t35.0-12/27265864_10211041540329975_768974244_o.png?oh=630a8258eec66be313e689f4410de05f&oe=5A6B95E7)
+### Homepage
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Homepage.png)
+***
+### Recipes
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Recipes.png)
+***
+### Recipe Showpage
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Recipe%20Showpage.png)
+***
+### Stories
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Stories.png)
+***
+### Story Showpage
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Story%20Showpage.png)
+***
+### Categories
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Categories.png)
+***
+### How-tos
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/How-tos.png)
+***
+### Videos
+![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Videos.png)
+
