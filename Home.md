@@ -1,5 +1,3 @@
-Welcome to Food Stories wiki!
-
 # Food Stories Proposal
 
 * [MVP List](https://github.com/locphan2207/Food-Stories/wiki/MVP-List) 
