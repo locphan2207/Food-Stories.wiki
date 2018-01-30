@@ -14,7 +14,7 @@
 * Users can comments on recipe or story posts
 * Users can reply or like a comment   
 
-**Bonus**: Videos
-**Bonus**: Liking
+**Bonus**: Videos  
+**Bonus**: Liking  
 **Bonus**: Ingredient with unit converting and multiplying  
-**Bonus**: Comments with photo uploading
+**Bonus**: Comments with photo uploading  
