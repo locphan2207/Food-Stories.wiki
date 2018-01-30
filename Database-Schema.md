@@ -2,7 +2,7 @@
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
-| `username` | string | not null, indexed |
+| `username` | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
 | `pic_url` | string | not null |
 | `password_digest` | string | not null |
@@ -15,14 +15,14 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `author` | string | not null |
+| `author_id` | integer | not null |
 | `img_url` | string | not null |
 | `rating` | integer | |
 | `difficulty` | string | not null |
 | `preparation_min` | integer | |
 | `baking_min` | integer | |
 | `resting_min` | integer | |
-| `ingredient_ids` | integer | not null |
+| `ingredients` | text | not null |
 | `text` | text | not null | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -36,7 +36,7 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `author` | string | not null |
+| `author` | string | not null, foreign key |
 | `img_url` | string | not null |
 | `text` | text | |
 | `created_at` | datetime | not null |
@@ -63,7 +63,7 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `recipe_id` | integer | not null, foreign key |
-| `user_id` | integer | not null, foreign key |
+| `author_id` | integer | not null, foreign key |
 | `comment_id` | integer | |
 | `like_num` | integer | |
 | `text` | string | not null |
