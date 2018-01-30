@@ -28,7 +28,7 @@
 `GET /api/recipes` - returns relevant recipes  
 `GET /api/recipes/:id` - returns recipe  
 `POST /api/recipes` - creates a recipe  
-`PATCH /api/recipes/:id` - edit a recipe (or add rating)
+`PATCH /api/recipes/:id` - edit a recipe (or add rating)  
 `DELETE /api/recipes/:id` - remove a recipe   
 
 ### comments
