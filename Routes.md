@@ -5,9 +5,9 @@
 * /login - Log In form
 * /signup - Sign Up form
 * /recipes - Recipe Index
-  * /recipes/:recipeId - Recipe Showpage
+* /recipes/:recipeId - Recipe Showpage
 * /stories - Story Index
-  * /stories/:storyId - Story Showpage
+* /stories/:storyId - Story Showpage
 ***
 ## API Endpoints
 ### users 
