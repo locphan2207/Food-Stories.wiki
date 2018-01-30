@@ -58,11 +58,11 @@
 **Note**: `video_url` is Vimeo/Youtube   
 
 ---
-### `recipe_comments`
+### `comments`
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
-| `recipe_id` | integer | not null, foreign key |
+| `commentable_id` | integer | not null, foreign key, polymorphic |
 | `author_id` | integer | not null, foreign key |
 | `comment_id` | integer | |
 | `like_num` | integer | |
@@ -71,19 +71,4 @@
 | `updated_at` | datetime | not null | 
 
 
-**Note**: `comment_id` is in table   
-
----
-### `story_comments`
-| column name | data type | details |
-| :--- | :--- | :--- |
-| `id` | integer | not null, primary key |
-| `story_id` | integer | not null, foreign key |
-| `user_id` | integer | not null, foreign key |
-| `comment_id` | integer | |
-| `like_num` | integer | |
-| `text` | string | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null | 
-
-**Note**: `comment_id` is in table
+**Note**: `commentable_id` is polymorphic reference 
