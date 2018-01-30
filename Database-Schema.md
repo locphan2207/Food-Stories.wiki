@@ -43,19 +43,7 @@
 | `updated_at` | datetime | not null | 
 
        
-**Note**: rich text editor for `text`?   
-
----
-### `videos`
-| column name | data type | details |
-| :--- | :--- | :--- |
-| `id` | integer | not null, primary key |
-| `title` | string | not null |
-| `video_url` | string | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null | 
-
-**Note**: `video_url` is Vimeo/Youtube   
+**Note**: rich text editor for `text`?    
 
 ---
 ### `comments`
@@ -71,4 +59,18 @@
 | `updated_at` | datetime | not null | 
 
 
-**Note**: `commentable_id` is polymorphic reference 
+**Note**: `commentable_id` is polymorphic reference   
+
+
+---
+**Bonus** (for later)
+### `videos`
+| column name | data type | details |
+| :--- | :--- | :--- |
+| `id` | integer | not null, primary key |
+| `title` | string | not null |
+| `video_url` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | 
+
+**Note**: `video_url` is Vimeo/Youtube  
