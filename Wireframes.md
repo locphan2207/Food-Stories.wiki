@@ -19,6 +19,7 @@
 ### Categories
 ![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/Categories.png)
 ***
+**BONUS** (for later)
 ### How-tos
 ![](https://raw.githubusercontent.com/locphan2207/Food-Stories/master/photos/How-tos.png)
 ***
