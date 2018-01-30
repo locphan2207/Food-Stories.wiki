@@ -22,7 +22,7 @@
 | `preparation_min` | integer | |
 | `baking_min` | integer | |
 | `resting_min` | integer | |
-| `ingredients` | text | not null |
+| `ingredients` | string | not null |
 | `text` | text | not null | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
