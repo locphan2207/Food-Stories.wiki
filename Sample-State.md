@@ -13,7 +13,7 @@
         resting_min: 0,
         ingredients: "..."
         text: "...",
-        comments: ["3", "5"]
+        comment_ids: ["3", "5"]
       },
       "3": {
         id: "3",
@@ -26,7 +26,7 @@
         resting_min: 0,
         ingredients: "..."
         text: "...",
-        comments: ["1", "2"]
+        comment_ids: ["1", "2"]
       },
     },
     stories: {
@@ -35,14 +35,14 @@
         author_id: "2",
         img_url: "...",
         text: "...",
-        comments: [...]
+        comment_ids: [...]
       },
       "3": {
         id: "3",
         author_id: "10",
         img_url: "...",
         text: "...",
-        comments: [...]
+        comment_ids: [...]
       },
     }
     comments: {
