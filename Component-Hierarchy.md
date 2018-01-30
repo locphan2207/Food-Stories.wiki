@@ -18,14 +18,9 @@
 * `SearchFormContainer` + `SearchForm`
   * `FilterOptionsContainer` + `FilterOptions`
       * `FilterOptionItem`
-  * `SearchResult`
+  * `SearchResult`  
 ***
-### How-To Index / Video Index
-* `HowtoIndexContainer` + `HowtoIndex`
-  * `HowtoIndexItem` (Can be reused for Video)
-
-***
-### Article (or Story)
+### Article (for Recipe and Story Showpage)
 * `Article`
   * `ArticleHeader`
     * `ArticleNavbarContainer` + `ArticleNavbar`
@@ -39,4 +34,15 @@
 * `CommentContainer` + `Comment`
   * `CommentFormContainer` + `CommentForm`
   * `CommentIndexContainer` + `CommentIndex`
-      * `CommentIndexItem`
+      * `CommentIndexItem`  
+
+***
+### Suggestion
+* `SuggestionContainer` + `Suggestion`
+  * `SuggestionItem`  
+
+***
+**BONUS** (for later)
+### How-To Index / Video Index
+* `HowtoIndexContainer` + `HowtoIndex`
+  * `HowtoIndexItem` (Can be reused for Video)
