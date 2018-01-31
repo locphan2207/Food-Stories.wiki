@@ -1,4 +1,4 @@
-# Food Stories Proposal
+### [Food Stories](https://food-stories.herokuapp.com/)
 
 * [MVP List](https://github.com/locphan2207/Food-Stories/wiki/MVP-List) 
 * [Schema](https://github.com/locphan2207/Food-Stories/wiki/Database-Schema) 
