@@ -36,7 +36,7 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `author` | string | not null, foreign key |
+| `author_id` | integer | not null, foreign key |
 | `img_url` | string | not null |
 | `text` | text | |
 | `created_at` | datetime | not null |
