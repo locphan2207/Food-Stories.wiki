@@ -51,6 +51,7 @@
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
 | `commentable_id` | integer | not null, foreign key, polymorphic |
+| `comentable_type` | string | not null, polymorphic |
 | `author_id` | integer | not null, foreign key |
 | `comment_id` | integer | |
 | `like_num` | integer | |
