@@ -1,6 +1,9 @@
 ```JavaScript
 {
   entities: {
+    searchResult: {
+      recipeIds: [2, 4, 5, 8, 9 ...]
+    },
     recipes: {
       "2": {
         id: "2",
