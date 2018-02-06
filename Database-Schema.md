@@ -50,8 +50,8 @@
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
-| `commentable_id` | integer | not null, foreign key, polymorphic (unique index with `commentable_type` |
-| `comentable_type` | string | not null, polymorphic (unique index with `commentable_id`)|
+| `commentable_id` | integer | not null, foreign key, polymorphic |
+| `comentable_type` | string | not null, polymorphic |
 | `author_id` | integer | not null, foreign key |
 | `parent_comment_id` | integer | |
 | `text` | string | not null |
@@ -61,7 +61,7 @@
 | `updated_at` | datetime | not null | 
 
 
-**Note**: `commentable_id` is polymorphic reference   
+**Note**: Add index as `[commentable_type, commentable_id]` 
 
 
 ---
