@@ -50,12 +50,13 @@
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not null, primary key |
-| `commentable_id` | integer | not null, foreign key, polymorphic |
-| `comentable_type` | string | not null, polymorphic |
+| `commentable_id` | integer | not null, foreign key, polymorphic (unique index with `commentable_type` |
+| `comentable_type` | string | not null, polymorphic (unique index with `commentable_id`)|
 | `author_id` | integer | not null, foreign key |
-| `comment_id` | integer | |
-| `like_num` | integer | |
+| `parent_comment_id` | integer | |
 | `text` | string | not null |
+| `img_url`| string | |
+| `like_num` | integer | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | 
 
