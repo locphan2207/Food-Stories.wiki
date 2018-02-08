@@ -19,4 +19,4 @@
 **Bonus**:
 - [ ] Videos
 - [x] Ingredient with unit converting and multiplying  
-- [ ] Comments with photo uploading 
+- [x] Comments with photo uploading 
